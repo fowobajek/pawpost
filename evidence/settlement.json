@@ -1,0 +1,254 @@
+[
+  {
+    "scenario": "clean",
+    "refunded": false,
+    "result": {
+      "entries": [
+        {
+          "cause": "kopi",
+          "gross": 12000,
+          "fees": 810,
+          "refunds": 0,
+          "opening": 1000,
+          "reload": 10000,
+          "closing": 10190,
+          "bank": 2000,
+          "bankGap": 0,
+          "creditGap": 0,
+          "delta": 9190,
+          "net": 11190,
+          "ok": true
+        },
+        {
+          "cause": "bunga",
+          "gross": 8000,
+          "fees": 540,
+          "refunds": 0,
+          "opening": 12000,
+          "reload": 0,
+          "closing": 11460,
+          "bank": 8000,
+          "bankGap": 0,
+          "creditGap": 0,
+          "delta": -540,
+          "net": 7460,
+          "ok": true
+        }
+      ],
+      "bank": 10000,
+      "delta": 8650,
+      "net": 18650,
+      "ok": true
+    }
+  },
+  {
+    "scenario": "shift",
+    "refunded": false,
+    "result": {
+      "entries": [
+        {
+          "cause": "kopi",
+          "gross": 12000,
+          "fees": 810,
+          "refunds": 0,
+          "opening": 1000,
+          "reload": 10000,
+          "closing": 10190,
+          "bank": 1900,
+          "bankGap": -100,
+          "creditGap": 0,
+          "delta": 9190,
+          "net": 11190,
+          "ok": false
+        },
+        {
+          "cause": "bunga",
+          "gross": 8000,
+          "fees": 540,
+          "refunds": 0,
+          "opening": 12000,
+          "reload": 0,
+          "closing": 11460,
+          "bank": 8100,
+          "bankGap": 100,
+          "creditGap": 0,
+          "delta": -540,
+          "net": 7460,
+          "ok": false
+        }
+      ],
+      "bank": 10000,
+      "delta": 8650,
+      "net": 18650,
+      "ok": false
+    }
+  },
+  {
+    "scenario": "credit",
+    "refunded": false,
+    "result": {
+      "entries": [
+        {
+          "cause": "kopi",
+          "gross": 12000,
+          "fees": 810,
+          "refunds": 0,
+          "opening": 1000,
+          "reload": 10000,
+          "closing": 10190,
+          "bank": 2000,
+          "bankGap": 0,
+          "creditGap": 0,
+          "delta": 9190,
+          "net": 11190,
+          "ok": true
+        },
+        {
+          "cause": "bunga",
+          "gross": 8000,
+          "fees": 540,
+          "refunds": 0,
+          "opening": 12000,
+          "reload": 0,
+          "closing": 11360,
+          "bank": 8000,
+          "bankGap": 0,
+          "creditGap": -100,
+          "delta": -640,
+          "net": 7460,
+          "ok": false
+        }
+      ],
+      "bank": 10000,
+      "delta": 8550,
+      "net": 18650,
+      "ok": false
+    }
+  },
+  {
+    "scenario": "clean",
+    "refunded": true,
+    "result": {
+      "entries": [
+        {
+          "cause": "kopi",
+          "gross": 12000,
+          "fees": 810,
+          "refunds": 0,
+          "opening": 1000,
+          "reload": 10000,
+          "closing": 10190,
+          "bank": 2000,
+          "bankGap": 0,
+          "creditGap": 0,
+          "delta": 9190,
+          "net": 11190,
+          "ok": true
+        },
+        {
+          "cause": "bunga",
+          "gross": 8000,
+          "fees": 540,
+          "refunds": 2000,
+          "opening": 12000,
+          "reload": 0,
+          "closing": 11460,
+          "bank": 6000,
+          "bankGap": 0,
+          "creditGap": 0,
+          "delta": -540,
+          "net": 5460,
+          "ok": true
+        }
+      ],
+      "bank": 8000,
+      "delta": 8650,
+      "net": 16650,
+      "ok": true
+    }
+  },
+  {
+    "scenario": "shift",
+    "refunded": true,
+    "result": {
+      "entries": [
+        {
+          "cause": "kopi",
+          "gross": 12000,
+          "fees": 810,
+          "refunds": 0,
+          "opening": 1000,
+          "reload": 10000,
+          "closing": 10190,
+          "bank": 1900,
+          "bankGap": -100,
+          "creditGap": 0,
+          "delta": 9190,
+          "net": 11190,
+          "ok": false
+        },
+        {
+          "cause": "bunga",
+          "gross": 8000,
+          "fees": 540,
+          "refunds": 2000,
+          "opening": 12000,
+          "reload": 0,
+          "closing": 11460,
+          "bank": 6100,
+          "bankGap": 100,
+          "creditGap": 0,
+          "delta": -540,
+          "net": 5460,
+          "ok": false
+        }
+      ],
+      "bank": 8000,
+      "delta": 8650,
+      "net": 16650,
+      "ok": false
+    }
+  },
+  {
+    "scenario": "credit",
+    "refunded": true,
+    "result": {
+      "entries": [
+        {
+          "cause": "kopi",
+          "gross": 12000,
+          "fees": 810,
+          "refunds": 0,
+          "opening": 1000,
+          "reload": 10000,
+          "closing": 10190,
+          "bank": 2000,
+          "bankGap": 0,
+          "creditGap": 0,
+          "delta": 9190,
+          "net": 11190,
+          "ok": true
+        },
+        {
+          "cause": "bunga",
+          "gross": 8000,
+          "fees": 540,
+          "refunds": 2000,
+          "opening": 12000,
+          "reload": 0,
+          "closing": 11360,
+          "bank": 6000,
+          "bankGap": 0,
+          "creditGap": -100,
+          "delta": -640,
+          "net": 5460,
+          "ok": false
+        }
+      ],
+      "bank": 8000,
+      "delta": 8550,
+      "net": 16650,
+      "ok": false
+    }
+  }
+]

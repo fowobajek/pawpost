@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcfaf4">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob:; connect-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>PawPost · A pet postcard for a shelter</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=d32ca0b033971a68">
+  <script defer src="model.js?v=56bf8eed5fe7e2d6"></script>
+  <script defer src="portrait.js?v=6b7276ceabbcc1a8"></script>
+  <script defer src="simd.js?v=c22339d991831bc9"></script>
+  <script defer src="mobile.js?v=7fa7316529989bb2"></script>
+  <script defer src="photos.js?v=4529db7fd23622aa"></script>
+  <script defer src="gifts.js?v=666e6304cde167e2"></script>
+  <script defer src="drawing.js?v=666f9a2ee00180e9"></script>
+  <script defer src="words.js?v=f56c566b1fd5b099"></script>
+  <script defer src="app.js?v=32796f9087e5c8a0"></script>
+</head>
+<body>
+  <a href="#editor" class="skip" data-t="skip">Skip to editor</a>
+  <header class="masthead">
+    <div class="shell mast">
+      <div class="brand"><img src="assets/mark.svg" alt="" width="50" height="48">PawPost</div>
+      <nav aria-label="PawPost">
+        <button id="how" class="text-btn" data-t="how">How it works</button>
+        <button id="results" class="text-btn" data-t="results">Model results</button>
+        <button id="history" class="text-btn"><span data-i="receipt"></span><span data-t="log">Gift log</span><span class="log-n" id="giftCount" hidden>0</span></button>
+        <button id="language" class="lang" aria-label="Tukar ke Bahasa Melayu"><span data-i="globe"></span><span id="langLabel">BM</span></button>
+      </nav>
+    </div>
+  </header>
+  <main class="shell composer" id="editor">
+    <section class="intro">
+      <h1><span id="headline">Send a little</span> <span class="love"><span id="accent">love.</span><svg aria-hidden="true" viewBox="0 0 174 19"><path d="M4 13 Q60 -1 154 7 Q168 10 126 13 L72 16" /></svg></span></h1>
+      <p data-t="sub">Make a free pet postcard. Add an optional gift for shelter animals.</p>
+    </section>
+    <div class="fields">
+      <section id="picker" class="editor-section" aria-labelledby="pictureTitle">
+        <div class="step-head">
+          <h2 id="pictureTitle"><span class="num">1</span><span data-t="photos">Pick a photo</span></h2>
+          <div class="samples" id="sampleSwitch">
+            <button data-roll="milo" aria-pressed="true"><span data-i="cat"></span>Milo</button>
+            <button data-roll="pepper" aria-pressed="false"><span data-i="dog"></span>Pepper</button>
+            <button data-roll="mine" aria-pressed="false" hidden><span data-t="mine">Mine</span></button>
+          </div>
+        </div>
+        <div class="drop" id="drop" data-count="loading">
+          <div class="film" id="thumbs" role="group" aria-labelledby="pictureTitle"></div>
+          <button id="upload" class="add-photo"><span data-i="add"></span><span data-t="upload">Add photos</span></button>
+          <input hidden id="files" type="file" accept="image/jpeg,image/png,image/webp,.jpeg,.jpg,.png,.webp" multiple>
+          <p class="drop-cover" data-t="drop">Drop your photos here</p>
+        </div>
+        <div class="photo-meta">
+          <span id="rollInfo"></span>
+          <button class="light-link" id="remove" hidden data-t="remove">Remove photo</button>
+          <button class="light-link" id="clear" hidden data-t="clear">Clear mine</button>
+        </div>
+        <p id="fileStatus" class="warning" role="alert" hidden></p>
+        <div class="insight" id="advice">
+          <div class="spark" data-i="spark"></div>
+          <div class="advice-text" aria-live="polite" aria-atomic="true">
+            <strong id="pickTitle" data-t="loading">Comparing the photos…</strong>
+            <p id="pickNote" data-t="local">Photos stay on your device.</p>
+          </div>
+          <button class="plain why" id="why" data-t="why">Why?</button>
+        </div>
+        <p class="privacy"><span data-i="lock"></span><span data-t="privacy">Private on this device · 1–5 JPG, PNG or WebP photos</span></p>
+      </section>
+      <section class="editor-section notes" aria-labelledby="noteTitle">
+        <div class="step-head">
+          <h2 id="noteTitle"><span class="num">2</span><span data-t="write">Write a note</span></h2>
+          <button class="plain" id="ideas"><span data-i="pen"></span><span data-t="ideas">Message ideas</span></button>
+        </div>
+        <div class="pair">
+          <label><span data-t="from">Pet’s name</span><input id="petName" maxlength="24" autocomplete="off" dir="auto" value="Milo"></label>
+          <label><span data-t="to">To</span><input id="toName" maxlength="24" autocomplete="off" dir="auto" value="Aina"></label>
+        </div>
+        <label class="msg-label"><span data-t="note">Message</span><span class="counter" id="used">0 / 96</span>
+          <textarea id="message" rows="2" maxlength="96" dir="auto" aria-describedby="used" autocomplete="off">I saved you a spot in the sun. Come sit with me soon!</textarea>
+        </label>
+        <button id="jump" class="btn secondary" data-t="see">See my postcard</button>
+      </section>
+    </div>
+    <section class="preview" id="preview" aria-label="Postcard" tabindex="-1">
+      <div class="paper" id="mat">
+        <div class="caption"><span class="live-dot"></span><span data-t="preview">Live preview</span></div>
+        <button id="quickAdd" class="quick"><span data-i="add"></span><span id="quickText">Use my photos</span></button>
+        <button class="expand" id="expand" aria-label="Enlarge postcard"><span data-i="expand"></span></button>
+        <svg class="mail-line" aria-hidden="true" viewBox="0 0 720 580" preserveAspectRatio="none">
+          <path d="M-23 193C29 175 108 90 61 60C32 42 17 96 81 89C201 87 221 -55 248 -34 M401 611 C440 537 637 569 676 491C714 408 591 420 657 477C708 524 781 451 779 434" />
+        </svg>
+        <div class="postcard" id="cardWrap">
+          <canvas id="card" width="1680" height="1192" role="img" aria-label="Postcard preview"></canvas>
+        </div>
+        <div class="corner"><span data-i="paw"></span><span data-i="paw"></span></div>
+      </div>
+      <div class="toolbar">
+        <div class="theme" id="theme" role="group" aria-label="Color">
+          <span data-t="ink">Ink</span>
+          <button class="swatch" data-theme="fern" aria-pressed="true" aria-label="Forest"></button>
+          <button class="swatch" data-theme="tomato" aria-pressed="false" aria-label="Papaya"></button>
+          <button class="swatch" data-theme="blue" aria-pressed="false" aria-label="Bay"></button>
+          <button class="swatch" data-theme="plum" aria-pressed="false" aria-label="Plum"></button>
+        </div>
+        <button class="plain" id="crop"><span data-i="sliders"></span><span data-t="frame">Adjust photo</span></button>
+      </div>
+      <div class="actions">
+        <button class="btn primary" id="download"><span data-i="download"></span><span data-t="save">Save postcard</span></button>
+        <button class="btn coral" id="give"><span data-i="heart"></span><span data-t="give">Gift a stamp</span></button>
+      </div>
+      <div class="hint"><span data-i="stamp"></span><span data-t="hint">Try a shelter gift to unlock a special stamp and phone wallpaper.</span></div>
+      <p id="demoWarning" class="sandbox-text" data-t="demo">Demo only · No real money moves</p>
+      <div class="reward" id="reward" hidden>
+        <button class="plain" id="stampToggle" aria-pressed="true" data-t="stampOn">Special stamp on</button>
+        <button class="plain" id="wallpaper"><span data-i="phone"></span><span data-t="wall">Save wallpaper</span></button>
+      </div>
+    </section>
+  </main>
+  <footer class="shell">
+    <p data-t="footer">PawPost · A fundraising prototype for AI Fur Good</p>
+    <button class="light-link" id="policy" data-t="policy">Privacy & credits</button>
+  </footer>
+  <dialog id="modal" aria-labelledby="modalHeading"><div id="modalBody"></div></dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript>Turn on JavaScript to make a postcard. Photos are processed locally.</noscript>
+</body>
+</html>
