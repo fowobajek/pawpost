@@ -1,0 +1,244 @@
+1
+00:00:00,360 --> 00:00:02,400
+Three photos of the same puppy.
+
+2
+00:00:02,480 --> 00:00:05,920
+Which one would you send to the
+person who gave her a second chance?
+
+3
+00:00:06,120 --> 00:00:09,440
+With PawPost, I can turn that
+photo into a free postcard,
+
+4
+00:00:09,520 --> 00:00:12,360
+and help a shelter care for the
+next animal through the door.
+
+5
+00:00:12,800 --> 00:00:15,800
+Here are three new files. I’ll
+drop them into the editor.
+
+6
+00:00:16,040 --> 00:00:20,000
+A tiny neural network compares the
+pictures right here on my device.
+
+7
+00:00:20,160 --> 00:00:22,440
+It looks for one pet facing the camera,
+
+8
+00:00:22,480 --> 00:00:24,280
+with a clearly visible eye.
+
+9
+00:00:24,400 --> 00:00:27,760
+The photos stay with me. I
+can even do this offline.
+
+10
+00:00:28,000 --> 00:00:30,680
+See the star? That’s a suggestion.
+
+11
+00:00:30,800 --> 00:00:32,880
+The check mark is my choice.
+
+12
+00:00:33,200 --> 00:00:37,640
+When two photos score too close
+together, I get to decide.
+
+13
+00:00:37,880 --> 00:00:40,280
+I’ll write a thank you in my own words,
+
+14
+00:00:40,360 --> 00:00:42,960
+adjust the crop, and save the card.
+
+15
+00:00:43,240 --> 00:00:45,960
+No sign-up. No payment.
+
+16
+00:00:46,080 --> 00:00:50,680
+Now I can choose a gold paw stamp
+and a matching phone wallpaper.
+
+17
+00:00:51,480 --> 00:00:55,680
+I’ll try a gift of 20
+ringgit for veterinary care.
+
+18
+00:00:56,200 --> 00:00:58,440
+After the estimated processing fee,
+
+19
+00:00:58,520 --> 00:01:02,000
+the shelter keeps 18 ringgit and 65 sen.
+
+20
+00:01:02,400 --> 00:01:06,600
+Both shelters are fictional.
+This checkout is a simulation.
+
+21
+00:01:06,800 --> 00:01:08,800
+A declined gift adds nothing.
+
+22
+00:01:09,000 --> 00:01:11,880
+I can try again or just keep my card.
+
+23
+00:01:12,040 --> 00:01:13,760
+Here’s a confirmation.
+
+24
+00:01:13,880 --> 00:01:16,520
+Replaying it leaves the total unchanged.
+
+25
+00:01:16,640 --> 00:01:18,680
+A refund reverses the gift.
+
+26
+00:01:18,760 --> 00:01:20,680
+We budget for the original fee.
+
+27
+00:01:20,760 --> 00:01:23,720
+A separate test ledger also
+rejects changed amounts
+
+28
+00:01:23,760 --> 00:01:26,000
+and handles refunds arriving first.
+
+29
+00:01:26,280 --> 00:01:28,120
+Does the model actually help?
+
+30
+00:01:28,360 --> 00:01:31,360
+We adapted a compact
+model for pet portraits.
+
+31
+00:01:31,480 --> 00:01:33,440
+We kept similar photos together,
+
+32
+00:01:33,560 --> 00:01:36,360
+and tested on over 1,500 pictures.
+
+33
+00:01:36,480 --> 00:01:38,400
+In 500 sets of three,
+
+34
+00:01:38,480 --> 00:01:41,880
+the model made a suggestion
+about a third of the time.
+
+35
+00:01:42,200 --> 00:01:44,800
+91% meet our criteria,
+
+36
+00:01:44,880 --> 00:01:47,280
+versus just over half by chance.
+
+37
+00:01:47,360 --> 00:01:49,600
+But those sets mix different pets.
+
+38
+00:01:49,720 --> 00:01:51,440
+So we ran a harder test.
+
+39
+00:01:51,480 --> 00:01:55,560
+Three photos from each of over
+5,000 separate listings.
+
+40
+00:01:55,760 --> 00:01:57,360
+When it made a suggestion,
+
+41
+00:01:57,400 --> 00:02:00,560
+the model matched the original
+cover about half the time,
+
+42
+00:02:00,600 --> 00:02:02,600
+against a third by chance.
+
+43
+00:02:02,680 --> 00:02:05,000
+A cover can simply be the first upload.
+
+44
+00:02:05,120 --> 00:02:07,600
+It tells us nothing about donations.
+
+45
+00:02:07,880 --> 00:02:11,480
+What if 10 of 1,000 monthly
+visitors gave 20 ringgit each?
+
+46
+00:02:11,600 --> 00:02:15,880
+After fees, that leaves
+186 ringgit and 50 sen.
+
+47
+00:02:16,000 --> 00:02:18,640
+Set aside 45 for support and hosting,
+
+48
+00:02:18,680 --> 00:02:20,480
+and three gifts cover costs.
+
+49
+00:02:20,560 --> 00:02:22,880
+With just two gifts, we fall short.
+
+50
+00:02:23,000 --> 00:02:25,920
+These are scenarios. We
+haven’t measured demand.
+
+51
+00:02:26,240 --> 00:02:30,600
+In a pilot, an approved shelter would
+receive the money through its own account.
+
+52
+00:02:30,760 --> 00:02:34,280
+We’d compare the same editor with
+and without photo suggestions.
+
+53
+00:02:34,520 --> 00:02:37,040
+The measure is money left
+for care per visitor,
+
+54
+00:02:37,120 --> 00:02:39,400
+including everyone who gives nothing.
+
+55
+00:02:39,680 --> 00:02:42,480
+Until then, try a photo of your own.
+
+56
+00:02:42,600 --> 00:02:44,840
+The card is yours to keep.
