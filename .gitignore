@@ -1,0 +1,14 @@
+# Keep all input and development artifacts out of publication.
+data/
+private/
+.venv/
+cache/
+.env*
+__pycache__/
+.ipynb_checkpoints/
+*.sqlite*
+*.pyc
+*.zip
+.DS_Store
+kaggle.json
+node_modules/
