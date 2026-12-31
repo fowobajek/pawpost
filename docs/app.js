@@ -6,7 +6,7 @@
   const all=selector=>Array.from(document.querySelectorAll(selector));
   const A=globalThis.PawArt, P=globalThis.Portrait, F=globalThis.PawPhotos, G=globalThis.PawGifts;
   const E=globalThis.PAW_FINDINGS, words=globalThis.PawWords;
-  const PUBLIC_SITE=''; // Optional. Set only to a verified public HTTPS directory after deployment.
+  const PUBLIC_SITE='https://fowobajek.github.io/pawpost/'; // Optional. Set only to a verified public HTTPS directory after deployment.
   const icons={
     globe:'M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0M3 12h18 M12 3C6.5 8 6.5 16 12 21C17.5 16 17.5 8 12 3Z',
     cat:'M4 10Q3 6 4 3L9 6Q12 5 15 6L20 3Q21 6 20 10C25 24-1 24 4 10M8 11v1m8-1v1m-5 3h2',
