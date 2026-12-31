@@ -1,0 +1,715 @@
+{
+  "frozen_utc": "2026-12-31T21:29:33+00:00",
+  "training": 6918,
+  "validation": 1490,
+  "test": 1504,
+  "validation_positives": 1047,
+  "split": "93355c5d933f2aca9b0a8dcdeb5561104b11e05f67a9c10ae032e174efc1f845",
+  "cutoffs": [
+    0.5,
+    0.15
+  ],
+  "selected": {
+    "ids": [
+      "large-base06-q9"
+    ],
+    "side": 320,
+    "views": 1,
+    "params": 2974167,
+    "mac": 435345600,
+    "bytes": 4294660,
+    "gzip": 3189154,
+    "mean_delta_bound": 0.006130214540058041,
+    "eligible": true,
+    "sha256": "24a1ae0ecf17d375345bf6baeb05a3591579f6aa3bb1ce4234567e8db7f30dc3",
+    "auc": 0.93019721,
+    "ap": 0.967452211,
+    "footprint": 3188710
+  },
+  "peak": {
+    "ids": [
+      "large-base06-q9"
+    ],
+    "side": 320,
+    "views": 2,
+    "params": 2974167,
+    "mac": 870691200,
+    "bytes": 4294653,
+    "gzip": 3189149,
+    "mean_delta_bound": 0.005949558528329491,
+    "eligible": true,
+    "sha256": "bde0e44ace17b83afaf4cbe75316ebe14a14a0531a3b35a4302754fc342c2632",
+    "auc": 0.931922013,
+    "ap": 0.968275236,
+    "footprint": 3188710
+  },
+  "trials": [
+    {
+      "ids": [
+        "first-base12-q8"
+      ],
+      "side": 224,
+      "views": 1,
+      "params": 926145,
+      "mac": 54901760,
+      "bytes": 1323932,
+      "gzip": 980078,
+      "mean_delta_bound": 0.03703425398456807,
+      "eligible": false,
+      "sha256": "98c11045be57940264b2d866ce2aff1535b1f7a60e43a37a16a1f461fab6c255",
+      "auc": 0.841749296,
+      "ap": 0.917207239,
+      "footprint": 979663
+    },
+    {
+      "ids": [
+        "first-base12-q8"
+      ],
+      "side": 224,
+      "views": 2,
+      "params": 926145,
+      "mac": 109803520,
+      "bytes": 1323931,
+      "gzip": 980079,
+      "mean_delta_bound": 0.03435483091501457,
+      "eligible": false,
+      "sha256": "0694849ccbec07ac097191269f42deebbacdd51d54e38319e04970a919ad963b",
+      "auc": 0.843998008,
+      "ap": 0.920145939,
+      "footprint": 979663
+    },
+    {
+      "ids": [
+        "first-base12-q9"
+      ],
+      "side": 224,
+      "views": 1,
+      "params": 926145,
+      "mac": 54901760,
+      "bytes": 1434054,
+      "gzip": 1060915,
+      "mean_delta_bound": 0.004760776094995549,
+      "eligible": true,
+      "sha256": "950df3f454158c88f7edae0b574e1bdfca491799bfdbf7cb5e824ae8c230936a",
+      "auc": 0.839401407,
+      "ap": 0.916843302,
+      "footprint": 1060475
+    },
+    {
+      "ids": [
+        "first-base12-q9"
+      ],
+      "side": 224,
+      "views": 2,
+      "params": 926145,
+      "mac": 109803520,
+      "bytes": 1434051,
+      "gzip": 1060917,
+      "mean_delta_bound": 0.004676422946342714,
+      "eligible": true,
+      "sha256": "2821dad84bc83d86034addb7769f41622a7aa49189590a6300bf2f3f87a0bd81",
+      "auc": 0.84202742,
+      "ap": 0.918543886,
+      "footprint": 1060475
+    },
+    {
+      "ids": [
+        "first-base12-q16"
+      ],
+      "side": 224,
+      "views": 1,
+      "params": 926145,
+      "mac": 54901760,
+      "bytes": 2546912,
+      "gzip": 1909363,
+      "mean_delta_bound": 7.919111128056531e-05,
+      "eligible": true,
+      "sha256": "bf27e52ca96bc5880c33eedf95b605317723fac93a83f1eb56647e750196b35f",
+      "auc": 0.839798112,
+      "ap": 0.916984208,
+      "footprint": 1908906
+    },
+    {
+      "ids": [
+        "first-base12-q16"
+      ],
+      "side": 224,
+      "views": 2,
+      "params": 926145,
+      "mac": 109803520,
+      "bytes": 2546907,
+      "gzip": 1909356,
+      "mean_delta_bound": 7.4013289648929e-05,
+      "eligible": true,
+      "sha256": "8dfceda724a00e6c8e273ee5d31d1f624d8b659e94efb67a92352fb087117683",
+      "auc": 0.842150312,
+      "ap": 0.918586255,
+      "footprint": 1908906
+    },
+    {
+      "ids": [
+        "guided-avg04-q8"
+      ],
+      "side": 320,
+      "views": 1,
+      "params": 929030,
+      "mac": 111564416,
+      "bytes": 1327822,
+      "gzip": 982548,
+      "mean_delta_bound": 0.021209596890376967,
+      "eligible": false,
+      "sha256": "1f0443dbee5033d61f02356849545ca972023f6af183de58163ee33c4e86f451",
+      "auc": 0.893077286,
+      "ap": 0.947285054,
+      "footprint": 982111
+    },
+    {
+      "ids": [
+        "guided-avg04-q8"
+      ],
+      "side": 320,
+      "views": 2,
+      "params": 929030,
+      "mac": 223128832,
+      "bytes": 1327820,
+      "gzip": 982548,
+      "mean_delta_bound": 0.019965135906415066,
+      "eligible": false,
+      "sha256": "6555f903cfcf766f07e980c54b1c02be9c707f8c1b15dc3b8039123344052ea5",
+      "auc": 0.895627839,
+      "ap": 0.949007917,
+      "footprint": 982111
+    },
+    {
+      "ids": [
+        "guided-avg04-q9"
+      ],
+      "side": 320,
+      "views": 1,
+      "params": 929030,
+      "mac": 111564416,
+      "bytes": 1441782,
+      "gzip": 1066577,
+      "mean_delta_bound": 0.007412943227576778,
+      "eligible": true,
+      "sha256": "faa5bc350e6b2829b73291b479c5bb174d7cbbdf7bf84641eaf762dcc80a1879",
+      "auc": 0.891954008,
+      "ap": 0.946435598,
+      "footprint": 1066140
+    },
+    {
+      "ids": [
+        "guided-avg04-q9"
+      ],
+      "side": 320,
+      "views": 2,
+      "params": 929030,
+      "mac": 223128832,
+      "bytes": 1441780,
+      "gzip": 1066575,
+      "mean_delta_bound": 0.007393433931497924,
+      "eligible": true,
+      "sha256": "8802a9588f9bb004dda909635960662149171f049de2b7e07397a8fe462db819",
+      "auc": 0.894196252,
+      "ap": 0.948037213,
+      "footprint": 1066140
+    },
+    {
+      "ids": [
+        "guided-avg04-q16"
+      ],
+      "side": 320,
+      "views": 1,
+      "params": 929030,
+      "mac": 111564416,
+      "bytes": 2554638,
+      "gzip": 1915212,
+      "mean_delta_bound": 8.118996930825547e-05,
+      "eligible": true,
+      "sha256": "b3675b4c79c2a25133cb2151c7dde19419fad01afc6a48c406875e257352e80a",
+      "auc": 0.892324841,
+      "ap": 0.946708338,
+      "footprint": 1914770
+    },
+    {
+      "ids": [
+        "guided-avg04-q16"
+      ],
+      "side": 320,
+      "views": 2,
+      "params": 929030,
+      "mac": 223128832,
+      "bytes": 2554642,
+      "gzip": 1915212,
+      "mean_delta_bound": 7.681327400397352e-05,
+      "eligible": true,
+      "sha256": "e6d818649265f0090eb2426054346263244ffee99efbfb491ab2008802c6b0dd",
+      "auc": 0.894493781,
+      "ap": 0.94838981,
+      "footprint": 1914770
+    },
+    {
+      "ids": [
+        "factor-base06-q8"
+      ],
+      "side": 320,
+      "views": 1,
+      "params": 929607,
+      "mac": 111564992,
+      "bytes": 1328600,
+      "gzip": 983123,
+      "mean_delta_bound": 0.02624499270383839,
+      "eligible": false,
+      "sha256": "d8bcc259c5d2a19cdfe99d72d1650c1cbd84c828fa6bcd9b26c55215f96bfe2a",
+      "auc": 0.891126103,
+      "ap": 0.944968766,
+      "footprint": 982701
+    },
+    {
+      "ids": [
+        "factor-base06-q8"
+      ],
+      "side": 320,
+      "views": 2,
+      "params": 929607,
+      "mac": 223129984,
+      "bytes": 1328601,
+      "gzip": 983121,
+      "mean_delta_bound": 0.025118454286875085,
+      "eligible": false,
+      "sha256": "5c64a8cfeb10ce66b8b205cc511dd7db329f0ffdc509b2ef68496b8d28db16e8",
+      "auc": 0.892986734,
+      "ap": 0.946911719,
+      "footprint": 982701
+    },
+    {
+      "ids": [
+        "factor-base06-q9"
+      ],
+      "side": 320,
+      "views": 1,
+      "params": 929607,
+      "mac": 111564992,
+      "bytes": 1443327,
+      "gzip": 1067587,
+      "mean_delta_bound": 0.006042954477768304,
+      "eligible": true,
+      "sha256": "54faa7fe4ff4bfae4d6cded80e38cbda85856a9294d1e08ce0dde26d281ab17b",
+      "auc": 0.891356795,
+      "ap": 0.94501112,
+      "footprint": 1067147
+    },
+    {
+      "ids": [
+        "factor-base06-q9"
+      ],
+      "side": 320,
+      "views": 2,
+      "params": 929607,
+      "mac": 223129984,
+      "bytes": 1443321,
+      "gzip": 1067585,
+      "mean_delta_bound": 0.00600687656017335,
+      "eligible": true,
+      "sha256": "3360b660ba407181b739b5b3ab32e16665915b4dd1f89a4d9de6c07776947d64",
+      "auc": 0.893124718,
+      "ap": 0.94675977,
+      "footprint": 1067147
+    },
+    {
+      "ids": [
+        "factor-base06-q16"
+      ],
+      "side": 320,
+      "views": 1,
+      "params": 929607,
+      "mac": 111564992,
+      "bytes": 2556183,
+      "gzip": 1916225,
+      "mean_delta_bound": 0.00010155291943536467,
+      "eligible": true,
+      "sha256": "4ba17959d91eff804d6e192bba4fd1347c07bd841c77441fff0c124348091006",
+      "auc": 0.891317987,
+      "ap": 0.945073825,
+      "footprint": 1915795
+    },
+    {
+      "ids": [
+        "factor-base06-q16"
+      ],
+      "side": 320,
+      "views": 2,
+      "params": 929607,
+      "mac": 223129984,
+      "bytes": 2556185,
+      "gzip": 1916227,
+      "mean_delta_bound": 9.757992311932265e-05,
+      "eligible": true,
+      "sha256": "94e8f0427a5f945f11c40412cf35ac5a691968cd48137137e28bf9cd66c59cb1",
+      "auc": 0.892958706,
+      "ap": 0.946635676,
+      "footprint": 1915795
+    },
+    {
+      "ids": [
+        "large-base06-q8"
+      ],
+      "side": 320,
+      "views": 1,
+      "params": 2974167,
+      "mac": 435345600,
+      "bytes": 4133602,
+      "gzip": 3067842,
+      "mean_delta_bound": 0.01285697923574167,
+      "eligible": false,
+      "sha256": "6ea76196b330cdc930029d61acc36cb0d317ede22099ddacf7a3c1bce8e4e13e",
+      "auc": 0.929483572,
+      "ap": 0.966532985,
+      "footprint": 3067388
+    },
+    {
+      "ids": [
+        "large-base06-q8"
+      ],
+      "side": 320,
+      "views": 2,
+      "params": 2974167,
+      "mac": 870691200,
+      "bytes": 4133600,
+      "gzip": 3067847,
+      "mean_delta_bound": 0.01231559383691369,
+      "eligible": false,
+      "sha256": "3a7c7db09bf2fef7ecd7aad7fc7a24dd3e35a2eb728fd4b7541d1105bd32c024",
+      "auc": 0.930783643,
+      "ap": 0.967506705,
+      "footprint": 3067388
+    },
+    {
+      "ids": [
+        "large-base06-q9"
+      ],
+      "side": 320,
+      "views": 1,
+      "params": 2974167,
+      "mac": 435345600,
+      "bytes": 4294660,
+      "gzip": 3189154,
+      "mean_delta_bound": 0.006130214540058041,
+      "eligible": true,
+      "sha256": "24a1ae0ecf17d375345bf6baeb05a3591579f6aa3bb1ce4234567e8db7f30dc3",
+      "auc": 0.93019721,
+      "ap": 0.967452211,
+      "footprint": 3188710
+    },
+    {
+      "ids": [
+        "large-base06-q9"
+      ],
+      "side": 320,
+      "views": 2,
+      "params": 2974167,
+      "mac": 870691200,
+      "bytes": 4294653,
+      "gzip": 3189149,
+      "mean_delta_bound": 0.005949558528329491,
+      "eligible": true,
+      "sha256": "bde0e44ace17b83afaf4cbe75316ebe14a14a0531a3b35a4302754fc342c2632",
+      "auc": 0.931922013,
+      "ap": 0.968275236,
+      "footprint": 3188710
+    },
+    {
+      "ids": [
+        "guided-avg04-q9",
+        "factor-base06-q9"
+      ],
+      "side": 320,
+      "views": 1,
+      "params": 1858637,
+      "mac": 223129408,
+      "bytes": 2885105,
+      "gzip": 2134164,
+      "mean_delta_bound": 0.007412943227576778,
+      "eligible": true,
+      "sha256": "9030e29755f2b624cfa3073d76fc469bf8edbe82219201d1d44bd58eb8fc25f1",
+      "auc": 0.896216428,
+      "ap": 0.948342985,
+      "footprint": 2133287
+    },
+    {
+      "ids": [
+        "guided-avg04-q9",
+        "factor-base06-q9"
+      ],
+      "side": 320,
+      "views": 2,
+      "params": 1858637,
+      "mac": 446258816,
+      "bytes": 2885101,
+      "gzip": 2134169,
+      "mean_delta_bound": 0.007393433931497924,
+      "eligible": true,
+      "sha256": "1983be537f383a7aef770b0efefaaf21e17ea4b02f7657570794eeb448498e87",
+      "auc": 0.897635079,
+      "ap": 0.949538656,
+      "footprint": 2133287
+    },
+    {
+      "ids": [
+        "guided-avg04-q9",
+        "factor-base06-q16"
+      ],
+      "side": 320,
+      "views": 1,
+      "params": 1858637,
+      "mac": 223129408,
+      "bytes": 3997966,
+      "gzip": 2982833,
+      "mean_delta_bound": 0.007412943227576778,
+      "eligible": true,
+      "sha256": "edc2d668a70014afe8db34943d0f93f67ba80cba303708c190a1cb8e18df48b1",
+      "auc": 0.896071976,
+      "ap": 0.948262792,
+      "footprint": 2981935
+    },
+    {
+      "ids": [
+        "guided-avg04-q9",
+        "factor-base06-q16"
+      ],
+      "side": 320,
+      "views": 2,
+      "params": 1858637,
+      "mac": 446258816,
+      "bytes": 3997959,
+      "gzip": 2982837,
+      "mean_delta_bound": 0.007393433931497924,
+      "eligible": true,
+      "sha256": "c6ee252e7f386671d55602736f568e751df772f69afe8f43f15754251c69b2e3",
+      "auc": 0.897645859,
+      "ap": 0.949551553,
+      "footprint": 2981935
+    },
+    {
+      "ids": [
+        "guided-avg04-q9",
+        "large-base06-q9"
+      ],
+      "side": 320,
+      "views": 1,
+      "params": 3903197,
+      "mac": 546910016,
+      "bytes": 5736434,
+      "gzip": 4255796,
+      "mean_delta_bound": 0.007412943227576778,
+      "eligible": true,
+      "sha256": "3abd805df09aa7847a4c3b700fe6badda1edfdd415a79265253c6cb0245b578b",
+      "auc": 0.922118662,
+      "ap": 0.962585428,
+      "footprint": 4254850
+    },
+    {
+      "ids": [
+        "guided-avg04-q9",
+        "large-base06-q9"
+      ],
+      "side": 320,
+      "views": 2,
+      "params": 3903197,
+      "mac": 1093820032,
+      "bytes": 5736430,
+      "gzip": 4255801,
+      "mean_delta_bound": 0.007393433931497924,
+      "eligible": true,
+      "sha256": "d1b4731d59342698b05c61ae98c7a20884b77e33287e30099d89bc52f8b22469",
+      "auc": 0.923278592,
+      "ap": 0.963724006,
+      "footprint": 4254850
+    },
+    {
+      "ids": [
+        "guided-avg04-q16",
+        "factor-base06-q9"
+      ],
+      "side": 320,
+      "views": 1,
+      "params": 1858637,
+      "mac": 223129408,
+      "bytes": 3997962,
+      "gzip": 2982815,
+      "mean_delta_bound": 0.006042954477768304,
+      "eligible": true,
+      "sha256": "91441e05ffe880be97e96001e14f9eb631b17bec01c647c81a6601a3ac5482be",
+      "auc": 0.896317761,
+      "ap": 0.948514148,
+      "footprint": 2981917
+    },
+    {
+      "ids": [
+        "guided-avg04-q16",
+        "factor-base06-q9"
+      ],
+      "side": 320,
+      "views": 2,
+      "params": 1858637,
+      "mac": 446258816,
+      "bytes": 3997958,
+      "gzip": 2982813,
+      "mean_delta_bound": 0.00600687656017335,
+      "eligible": true,
+      "sha256": "e322346edff9986f141f8595b5cf2e45a4d53f9eb74ff86babab57090a23f0ae",
+      "auc": 0.897923984,
+      "ap": 0.949835274,
+      "footprint": 2981917
+    },
+    {
+      "ids": [
+        "guided-avg04-q16",
+        "factor-base06-q16"
+      ],
+      "side": 320,
+      "views": 1,
+      "params": 1858637,
+      "mac": 223129408,
+      "bytes": 5110826,
+      "gzip": 3831492,
+      "mean_delta_bound": 0.00010155291943536467,
+      "eligible": true,
+      "sha256": "5645fba0ab36d608d955fbf3648abc1f3c8966b1a90ec28cb894f0677596ef0a",
+      "auc": 0.896294044,
+      "ap": 0.948549462,
+      "footprint": 3830565
+    },
+    {
+      "ids": [
+        "guided-avg04-q16",
+        "factor-base06-q16"
+      ],
+      "side": 320,
+      "views": 2,
+      "params": 1858637,
+      "mac": 446258816,
+      "bytes": 5110825,
+      "gzip": 3831492,
+      "mean_delta_bound": 9.757992311932265e-05,
+      "eligible": true,
+      "sha256": "71a5a1381398e06d72f3372c767f361cf1f8f4d2fb520d5488aeff61d423bb4f",
+      "auc": 0.897880864,
+      "ap": 0.949803482,
+      "footprint": 3830565
+    },
+    {
+      "ids": [
+        "guided-avg04-q16",
+        "large-base06-q9"
+      ],
+      "side": 320,
+      "views": 1,
+      "params": 3903197,
+      "mac": 546910016,
+      "bytes": 6849292,
+      "gzip": 5104380,
+      "mean_delta_bound": 0.006130214540058041,
+      "eligible": false,
+      "sha256": "f2c63fe198c5e550c9e7f4fa39d3ea9b6f3a9485e0f32202dc55753e28dad7af",
+      "auc": 0.922288986,
+      "ap": 0.96267811,
+      "footprint": 5103480
+    },
+    {
+      "ids": [
+        "guided-avg04-q16",
+        "large-base06-q9"
+      ],
+      "side": 320,
+      "views": 2,
+      "params": 3903197,
+      "mac": 1093820032,
+      "bytes": 6849289,
+      "gzip": 5104369,
+      "mean_delta_bound": 0.005949558528329491,
+      "eligible": false,
+      "sha256": "de7e3cf75fed8ed9e98215240cecc3d9a71731beaac8aeeb54876c39382e06d3",
+      "auc": 0.923461853,
+      "ap": 0.963843279,
+      "footprint": 5103480
+    },
+    {
+      "ids": [
+        "factor-base06-q9",
+        "large-base06-q9"
+      ],
+      "side": 320,
+      "views": 1,
+      "params": 3903774,
+      "mac": 546910592,
+      "bytes": 5737979,
+      "gzip": 4256696,
+      "mean_delta_bound": 0.006130214540058041,
+      "eligible": true,
+      "sha256": "aeef2279fd255f95f21d571a3373d59e611902f52483118085b8f1f08f44ad45",
+      "auc": 0.922511055,
+      "ap": 0.963229723,
+      "footprint": 4255857
+    },
+    {
+      "ids": [
+        "factor-base06-q9",
+        "large-base06-q9"
+      ],
+      "side": 320,
+      "views": 2,
+      "params": 3903774,
+      "mac": 1093821184,
+      "bytes": 5737972,
+      "gzip": 4256688,
+      "mean_delta_bound": 0.00600687656017335,
+      "eligible": true,
+      "sha256": "d49e4bf67ef2a1b946bbb72382e9be5ee9e3669c5f8dca7162a83b826e8c6d17",
+      "auc": 0.923679609,
+      "ap": 0.964114419,
+      "footprint": 4255857
+    },
+    {
+      "ids": [
+        "factor-base06-q16",
+        "large-base06-q9"
+      ],
+      "side": 320,
+      "views": 1,
+      "params": 3903774,
+      "mac": 546910592,
+      "bytes": 6850838,
+      "gzip": 5105476,
+      "mean_delta_bound": 0.006130214540058041,
+      "eligible": false,
+      "sha256": "62125da8427f88aabd408173ba2b022e3df50f2249fba1e6bf97453775eb2975",
+      "auc": 0.922375227,
+      "ap": 0.963235275,
+      "footprint": 5104505
+    },
+    {
+      "ids": [
+        "factor-base06-q16",
+        "large-base06-q9"
+      ],
+      "side": 320,
+      "views": 2,
+      "params": 3903774,
+      "mac": 1093821184,
+      "bytes": 6850831,
+      "gzip": 5105474,
+      "mean_delta_bound": 0.005949558528329491,
+      "eligible": false,
+      "sha256": "998d4952ea2ed866b7f94da02eeca2675dcf8c911bf924e1c5ddc1e4b597ae15",
+      "auc": 0.923558873,
+      "ap": 0.964132469,
+      "footprint": 5104505
+    }
+  ],
+  "source_weights": {
+    "small": "047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f",
+    "large": "5c1a416349c4cf298f2a6a5e2600ed0ee55e604713578f5e74e6bc8bcaef7997",
+    "dino": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1"
+  }
+}
